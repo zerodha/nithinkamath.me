@@ -13,3 +13,5 @@ The total charges paid by futures traders in India are ridiculous, the numbers i
 Securities Transaction Tax (STT) is good for the government to generate revenue, given that it is collected right when you make a transaction, but beyond a point, the volumes will drop, and people will stop trading and move to other things like crypto F&O, dabba trading, MTF (mtf.trading) and offshore betting apps. 
 
 I understand the need to put in a deterrent to stop people from speculating and curtail risks, but I don't think increasing STT is the way to do it. A better approach is to have a suitability framework that requires people to have a reasonable understanding before they trade F&O. Increasing STT just ends up hurting all participants, reduces liquidity, widens the spreads, and hurts the growth of the markets.
+
+[Read more here.](https://www.bloomberg.com/news/articles/2026-12-16/india-tax-squeezes-traders-in-world-s-costliest-stock-futures-market)
